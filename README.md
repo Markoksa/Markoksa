@@ -1,21 +1,29 @@
-# Hi, I'm Hossam Elgohary
+<p align="center">
+  <img src="assets/banner.png" alt="Hossam Elgohary, Python developer: bots, monitors and automation" width="100%">
+</p>
 
-Python developer building **bots, monitoring tools and business automation** for clients worldwide.
+<p align="center">
+  <img src="assets/build.png" alt="What I build: website chat and lead capture, Discord and Telegram bots, monitoring and alerts, scraping and data pipelines, automation, APIs" width="100%">
+</p>
 
-## What I build
-- **Website chat and lead capture**: embeddable widgets, CRM webhooks, human handover
-- **Discord and Telegram bots**: moderation, support tickets, community tools
-- **Monitoring and alerts**: uptime, content-change and price tracking with instant notifications
-- **Web scraping and data pipelines**: reliable, rate-limited, exported to CSV, JSON or Excel
-- **Automation**: reports, scheduled jobs, browser automation
-- **APIs**: FastAPI services with auth, tests and Docker
-
-## Stack
-Python, FastAPI, aiogram, discord.py, Playwright, Selenium, SQLite, Docker, Git
+<p align="center">
+  <img src="assets/stack.png" alt="Stack: Python, FastAPI, discord.py, aiogram, Playwright, Selenium, SQLite, Docker, Git" width="100%">
+</p>
 
 ## Featured projects
-- [sitechat](https://github.com/Markoksa/sitechat): embeddable website chat widget with lead scoring, booking and live human handover
-- [leadbot](https://github.com/Markoksa/leadbot): lead capture bot for Telegram, Discord and web chat with CRM webhooks
-- [discord-automod-bot](https://github.com/Markoksa/discord-automod-bot): Discord moderation bot with word, link and spam filters
+
+<p align="center">
+  <a href="https://github.com/Markoksa/sitechat"><img src="assets/card-sitechat.png" alt="sitechat: embeddable website chat widget" width="100%"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Markoksa/leadbot"><img src="assets/card-leadbot.png" alt="leadbot: lead capture bot for Telegram, Discord and web chat" width="100%"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Markoksa/discord-automod-bot"><img src="assets/card-discord-automod-bot.png" alt="discord-automod-bot: Discord moderation bot" width="100%"></a>
+</p>
 
 More projects are coming soon.
+
+<p align="center">
+  <a href="mailto:goxxgoxx2@gmail.com"><img src="assets/contact.png" alt="Need a bot, a monitor or an automation? goxxgoxx2@gmail.com" width="100%"></a>
+</p>
