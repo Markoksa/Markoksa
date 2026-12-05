@@ -1,7 +1,0 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Hossam Elgohary, Python developer: bots, monitors and automation" width="100%"></picture>
-
-<img src="assets/services.png" alt="Services: web scraping, automation, Discord and Telegram bots, monitoring and alerts, APIs, data pipelines" width="100%">
-
-I build Discord and Telegram bots, website monitors, scrapers and automation tools in Python.
-
-<img src="assets/skills.png" alt="Python, FastAPI, discord.py, aiogram, Playwright, Selenium, SQLite, Docker, Git" width="100%">
