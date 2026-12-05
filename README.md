@@ -6,4 +6,3 @@ I build Discord and Telegram bots, website monitors, scrapers and automation too
 
 <img src="assets/skills.png" alt="Python, FastAPI, discord.py, aiogram, Playwright, Selenium, SQLite, Docker, Git" width="100%">
 
-<a href="mailto:goxxgoxx2@gmail.com"><img src="assets/contact.png" alt="Need a bot, a monitor or an automation? goxxgoxx2@gmail.com" width="100%"></a>
