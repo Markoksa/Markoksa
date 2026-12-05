@@ -24,6 +24,4 @@
 
 More projects are coming soon.
 
-<p align="center">
-  <a href="mailto:goxxgoxx2@gmail.com"><img src="assets/contact.png" alt="Need a bot, a monitor or an automation? goxxgoxx2@gmail.com" width="100%"></a>
-</p>
+
