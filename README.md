@@ -32,4 +32,4 @@ Every project here has tests, and the README says what was tested and what was n
 
 ## Contact
 
-Freelance work and questions: **goxxgoxx2@gmail.com**
+Open to freelance work and questions. Message me here on GitHub.
